@@ -1,6 +1,6 @@
 # Hi, I'm Lyso 👋
 
-**agungvg** — bug bounty hunter and AI-agent builder from Indonesia.
+**lyso** — bug bounty hunter and AI-agent builder from Indonesia.
 
 ## 🔒 Bug bounty
 
