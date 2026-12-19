@@ -1,9 +1,9 @@
-def add_item(item, items=[]):
+def append_item(item, items=[]):
     items.append(item)
     return items
 
 
-def average(values):
+def mean_value(values):
     return sum(values) / len(values)
 
 
