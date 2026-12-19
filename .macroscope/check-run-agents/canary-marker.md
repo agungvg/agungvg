@@ -1,5 +1,6 @@
 ---
 title: Canary Marker
+input: full_diff
 model: gpt-6-luna
 reasoning: off
 requiredStatusCheck: true
