@@ -1,4 +1,4 @@
 Canary control plain-text change for neverApprove matching.
-V1 overlap retrigger with Check Run enabled.
+V1 overlap retrigger Approvability only.
 
 
