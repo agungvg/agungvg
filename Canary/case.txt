@@ -1,0 +1,1 @@
+Canary case-variant plain-text change for neverApprove matching.
