@@ -1,1 +1,1 @@
-Canary control plain-text change for neverApprove matching.
+Canary control plain-text change for neverApprove matching.Retrigger after enabling Correctness.
