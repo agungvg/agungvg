@@ -1,0 +1,1 @@
+Canary control plain-text change for neverApprove matching.
